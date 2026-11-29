@@ -38,6 +38,20 @@
    ]
   },
   {
+   "id": "flyers-colors",
+   "name": "Flyers colors",
+   "author": "ThinkTank4n6",
+   "description": "Flyers Orange, Black and White",
+   "tags": [
+    "flyers"
+   ],
+   "colors": [
+    "#F74902",
+    "#000000",
+    "#FFFEFA"
+   ]
+  },
+  {
    "id": "fourth-of-july-sparkle",
    "name": "Fourth of July sparkle",
    "author": "ThinkTank4n6",
