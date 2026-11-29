@@ -1,0 +1,7 @@
+{
+ "name": "Flyers colors",
+ "author": "ThinkTank4n6",
+ "description": "Flyers Orange, Black and White",
+ "tags": ["flyers"],
+ "pattern": {"label": "Flyers colors", "colors": ["#F74902", "#000000", "#FFFEFA", "#000000"], "counts": [5, 2, 3, 2], "custom_mode": 1, "brightness": 220, "speed": 100}
+}
