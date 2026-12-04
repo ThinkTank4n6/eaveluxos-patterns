@@ -142,6 +142,20 @@
    ]
   },
   {
+   "id": "santa-and-reindeer",
+   "name": "Santa and Reindeer",
+   "author": "Jeff Fincke",
+   "description": "Santa and Reindeer Flying Accros Front of House",
+   "tags": [],
+   "colors": [
+    "#DC6414",
+    "#FF0000",
+    "#000000",
+    "#6C2F00",
+    "#0000FF"
+   ]
+  },
+  {
    "id": "warm-architectural",
    "name": "Warm architectural white",
    "author": "ThinkTank4n6",
