@@ -1,0 +1,7 @@
+{
+ "name": "Christmas Elegance",
+ "author": "Jeff Fincke",
+ "description": "Just a nice looking pattern",
+ "tags": [],
+ "pattern": {"label": "Christmas Elegance", "colors": ["#DC1423", "#006E37", "#FFCF9B"], "counts": [2, 2, 2], "custom_mode": 1, "speed": 61, "brightness": 200}
+}
