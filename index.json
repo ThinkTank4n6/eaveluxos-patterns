@@ -17,6 +17,18 @@
    ]
   },
   {
+   "id": "christmas-elegance",
+   "name": "Christmas Elegance",
+   "author": "Jeff Fincke",
+   "description": "Just a nice looking pattern",
+   "tags": [],
+   "colors": [
+    "#DC1423",
+    "#006E37",
+    "#FFCF9B"
+   ]
+  },
+  {
    "id": "fall",
    "name": "Fall",
    "author": "ThinkTank4n6",
