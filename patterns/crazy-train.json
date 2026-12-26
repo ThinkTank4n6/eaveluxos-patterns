@@ -1,0 +1,7 @@
+{
+ "name": "Crazy Train",
+ "author": "Jeff Fincke",
+ "description": "Just some colors moving across the house.",
+ "tags": [],
+ "pattern": {"label": "Crazy Train", "colors": ["#8000FF", "#FFFFFF", "#8000FF", "#FF0000", "#8000FF", "#FF0000", "#FFFFFF", "#FF0000", "#8000FF", "#FF0000", "#00FFFF", "#00FF00", "#FFFF00"], "counts": [5, 10, 10, 5, 35, 40, 30, 60, 30, 40, 5, 5, 5], "custom_mode": 11, "speed": 100, "brightness": 200}
+}
