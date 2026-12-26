@@ -1,0 +1,7 @@
+{
+ "name": "Pac-Man Eating",
+ "author": "Matthew Parker",
+ "description": "Pac-Man eating and searching for Blinky, Pinky, Inky, and Clyde",
+ "tags": ["pac-man", "maze", "video game", "midway", "namco", "bandai", "80s"],
+ "pattern": {"label": "Pac-Man Eating", "colors": ["#FDFF00", "#FFFFFF", "#EA82E5", "#000000", "#D03E19", "#000000", "#46BFEE", "#000000", "#DB851C", "#FFFFFF"], "counts": [1, 2, 1, 1, 1, 1, 1, 1, 1, 90], "custom_mode": 1, "brightness": 255, "speed": 100, "exact_colors": true}
+}
