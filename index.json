@@ -191,6 +191,30 @@
    ]
   },
   {
+   "id": "pac-man-eating",
+   "name": "Pac-Man Eating",
+   "author": "Matthew Parker",
+   "description": "Pac-Man eating and searching for Blinky, Pinky, Inky, and Clyde",
+   "tags": [
+    "pac-man",
+    "maze",
+    "video game",
+    "midway",
+    "namco",
+    "bandai",
+    "80s"
+   ],
+   "colors": [
+    "#FDFF00",
+    "#FFFFFF",
+    "#EA82E5",
+    "#000000",
+    "#D03E19",
+    "#46BFEE",
+    "#DB851C"
+   ]
+  },
+  {
    "id": "santa-and-reindeer",
    "name": "Santa and Reindeer",
    "author": "Jeff Fincke",
