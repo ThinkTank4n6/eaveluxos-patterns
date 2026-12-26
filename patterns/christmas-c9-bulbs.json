@@ -1,0 +1,7 @@
+{
+ "name": "Christmas C9 Bulbs",
+ "author": "Matt Parker",
+ "description": "Classic 80s/90s Christmas C9 Bulbs",
+ "tags": ["c9", "christmas", "classic", "80s", "90s", "old school"],
+ "pattern": {"label": "Christmas C9 Bulbs", "colors": ["#DC1414", "#009632", "#0000FF", "#FF5A00", "#FFBE87"], "counts": [1, 1, 1, 1, 1], "custom_mode": 0, "speed": 60, "brightness": 255}
+}
