@@ -202,6 +202,23 @@
    "colors": [
     "#FFA757"
    ]
+  },
+  {
+   "id": "wild",
+   "name": "Wild",
+   "author": "Jeff Fincke",
+   "description": "An array of differnet colors",
+   "tags": [],
+   "colors": [
+    "#FF0000",
+    "#00FF00",
+    "#7800FF",
+    "#DC6414",
+    "#FFFF00",
+    "#00FFFF",
+    "#FF2600",
+    "#FFFFFF"
+   ]
   }
  ]
 }
