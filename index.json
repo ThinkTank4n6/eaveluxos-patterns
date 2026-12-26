@@ -17,21 +17,6 @@
    ]
   },
   {
-   "id": "candy-cane",
-   "name": "Candy cane",
-   "author": "ThinkTank4n6",
-   "description": "Red and white stripes that slowly chase along the roofline.",
-   "tags": [
-    "christmas",
-    "red",
-    "white"
-   ],
-   "colors": [
-    "#FF0000",
-    "#FFFFFF"
-   ]
-  },
-  {
    "id": "candy-cane-stripes-tlhq",
    "name": "Candy Cane Stripes - TLHQ",
    "author": "Matthew Parker",
