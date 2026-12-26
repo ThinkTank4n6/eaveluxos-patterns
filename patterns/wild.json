@@ -1,0 +1,7 @@
+{
+ "name": "Wild",
+ "author": "Jeff Fincke",
+ "description": "An array of differnet colors",
+ "tags": [],
+ "pattern": {"label": "Wild", "colors": ["#FF0000", "#00FF00", "#7800FF", "#DC6414", "#FFFF00", "#00FFFF", "#FF2600", "#FFFFFF"], "counts": [60, 5, 60, 5, 60, 5, 60, 5], "custom_mode": 1, "speed": 135, "brightness": 255, "exact_colors": true}
+}
