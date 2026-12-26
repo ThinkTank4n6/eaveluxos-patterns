@@ -1,0 +1,7 @@
+{
+ "name": "Christmas Flashy",
+ "author": "Matthew Parker",
+ "description": "Full Red and Green transitions.",
+ "tags": ["christmas", "flashy", "moody"],
+ "pattern": {"label": "Christmas Flashy", "colors": ["#FFFFFF", "#00FF00", "#FFFFFF", "#FF3000", "#FFFFFF", "#FF0000", "#00FF00", "#FF0000", "#FF0000", "#FFFFFF"], "counts": [5, 10, 10, 3, 35, 40, 30, 70, 40, 30], "custom_mode": 13, "speed": 168, "brightness": 255}
+}
