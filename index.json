@@ -246,6 +246,23 @@
    ]
   },
   {
+   "id": "twinkly-warms",
+   "name": "Twinkly Warms",
+   "author": "Matthew Parker",
+   "description": "Everyday warm white twinkle",
+   "tags": [
+    "warm",
+    "twinkle",
+    "white",
+    "soft",
+    "balance",
+    "calm"
+   ],
+   "colors": [
+    "#FF9227"
+   ]
+  },
+  {
    "id": "warm-architectural",
    "name": "Warm architectural white",
    "author": "ThinkTank4n6",
