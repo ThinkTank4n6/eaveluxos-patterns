@@ -1,0 +1,7 @@
+{
+ "name": "Candy Cane Stripes - TLHQ",
+ "author": "Matthew Parker",
+ "description": "Soothing candy cane stripes created and shared by Trimlight Headquarters via their Facebook",
+ "tags": ["fun", "candy", "cane", "candy cane", "christmas"],
+ "pattern": {"label": "Candy Cane Stripes - TLHQ", "colors": ["#FF0000", "#FFFFFF", "#FF0000", "#FFFFFF", "#FF0000", "#FFFFFF"], "counts": [6, 3, 2, 1, 2, 3], "custom_mode": 3, "speed": 14, "brightness": 255}
+}
