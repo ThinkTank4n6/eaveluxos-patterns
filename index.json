@@ -246,6 +246,25 @@
    ]
   },
   {
+   "id": "santa-sleigh-ride",
+   "name": "Santa Sleigh Ride",
+   "author": "Matthew Parker",
+   "description": "Santa's Sleigh pulled by 9 reindeer led by Rudolf",
+   "tags": [
+    "christmas",
+    "sleight",
+    "santa",
+    "chasing"
+   ],
+   "colors": [
+    "#006400",
+    "#FF0000",
+    "#FFFFFF",
+    "#000000",
+    "#8B4513"
+   ]
+  },
+  {
    "id": "twinkly-warms",
    "name": "Twinkly Warms",
    "author": "Matthew Parker",
