@@ -2,6 +2,21 @@
  "version": 1,
  "patterns": [
   {
+   "id": "arctic-glow",
+   "name": "Arctic Glow",
+   "author": "Jeff Fincke",
+   "description": "A group of colors to simulate cold weather",
+   "tags": [
+    "winter",
+    "cold weather"
+   ],
+   "colors": [
+    "#00D9D0",
+    "#8000FF",
+    "#007BFF"
+   ]
+  },
+  {
    "id": "candy-cane",
    "name": "Candy cane",
    "author": "ThinkTank4n6",
