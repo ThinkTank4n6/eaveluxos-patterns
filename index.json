@@ -61,6 +61,23 @@
    ]
   },
   {
+   "id": "christmas-flashy",
+   "name": "Christmas Flashy",
+   "author": "Matthew Parker",
+   "description": "Full Red and Green transitions.",
+   "tags": [
+    "christmas",
+    "flashy",
+    "moody"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#00FF00",
+    "#FF3000",
+    "#FF0000"
+   ]
+  },
+  {
    "id": "christmas-multiple",
    "name": "Christmas multiple",
    "author": "TomSlymsluski",
