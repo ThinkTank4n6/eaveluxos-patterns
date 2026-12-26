@@ -1,0 +1,7 @@
+{
+ "name": "Christmas multiple",
+ "author": "TomSlymsluski",
+ "description": "Multiple Christmas Colors",
+ "tags": ["christmas"],
+ "pattern": {"label": "Christmas multiple", "colors": ["#D71345", "#FF0000", "#4211D5", "#00FF00", "#428EF4", "#7241DA", "#0F3B00", "#FFFF00", "#FFFFFF", "#00FFFF", "#FF2600", "#DC6414", "#C5618B", "#005AF5"], "counts": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], "custom_mode": 1, "speed": 16, "brightness": 255, "exact_colors": true}
+}
