@@ -1,0 +1,7 @@
+{
+ "name": "Arctic Glow",
+ "author": "Jeff Fincke",
+ "description": "A group of colors to simulate cold weather",
+ "tags": ["winter", "cold weather"],
+ "pattern": {"label": "Arctic Glow", "colors": ["#00D9D0", "#8000FF", "#007BFF", "#8000FF"], "counts": [4, 4, 4, 4], "custom_mode": 14, "speed": 110, "brightness": 200}
+}
