@@ -49,6 +49,27 @@
    ]
   },
   {
+   "id": "christmas-c9-bulbs",
+   "name": "Christmas C9 Bulbs",
+   "author": "Matt Parker",
+   "description": "Classic 80s/90s Christmas C9 Bulbs",
+   "tags": [
+    "c9",
+    "christmas",
+    "classic",
+    "80s",
+    "90s",
+    "old school"
+   ],
+   "colors": [
+    "#DC1414",
+    "#009632",
+    "#0000FF",
+    "#FF5A00",
+    "#FFBE87"
+   ]
+  },
+  {
    "id": "christmas-elegance",
    "name": "Christmas Elegance",
    "author": "Jeff Fincke",
