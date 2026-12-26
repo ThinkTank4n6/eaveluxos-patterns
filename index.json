@@ -29,6 +29,25 @@
    ]
   },
   {
+   "id": "christmas-multiple",
+   "name": "Christmas multiple",
+   "author": "TomSlymsluski",
+   "description": "Multiple Christmas Colors",
+   "tags": [
+    "christmas"
+   ],
+   "colors": [
+    "#D71345",
+    "#FF0000",
+    "#4211D5",
+    "#00FF00",
+    "#428EF4",
+    "#7241DA",
+    "#0F3B00",
+    "#FFFF00"
+   ]
+  },
+  {
    "id": "fall",
    "name": "Fall",
    "author": "ThinkTank4n6",
