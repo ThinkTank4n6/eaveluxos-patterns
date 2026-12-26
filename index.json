@@ -48,6 +48,21 @@
    ]
   },
   {
+   "id": "crazy-train",
+   "name": "Crazy Train",
+   "author": "Jeff Fincke",
+   "description": "Just some colors moving across the house.",
+   "tags": [],
+   "colors": [
+    "#8000FF",
+    "#FFFFFF",
+    "#FF0000",
+    "#00FFFF",
+    "#00FF00",
+    "#FFFF00"
+   ]
+  },
+  {
    "id": "fall",
    "name": "Fall",
    "author": "ThinkTank4n6",
